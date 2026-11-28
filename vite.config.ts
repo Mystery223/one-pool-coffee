@@ -10,6 +10,12 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
+  build: {
+    sourcemap: false,
+  },
+  server: {
+    sourcemapIgnoreList: () => true,
+  },
   optimizeDeps: {
     exclude: ['lucide-react'],
   },

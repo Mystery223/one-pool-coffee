@@ -1,8 +1,8 @@
 /*
-# Caffe JDM - Initial Schema
+# One Pool Coffee - Initial Schema
 
 ## Overview
-Creates the database schema for Caffe JDM, a startup cafe website. This is a single-tenant (no auth) application: all visitors share the public data.
+Creates the database schema for One Pool COffee, a startup cafe website. This is a single-tenant (no auth) application: all visitors share the public data.
 
 ## New Tables
 

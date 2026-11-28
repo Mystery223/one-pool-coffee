@@ -84,22 +84,26 @@ function ReviewCard({ item }: { item: CustomerReview }) {
 
 function ReviewDots({ current, total, onSelect }: { current: number; total: number; onSelect: (i: number) => void }) {
   return (
-    <div className="flex items-center justify-center gap-2 mt-5">
+    <div className="flex items-center justify-center gap-1 mt-5">
       {Array.from({ length: total }).map((_, i) => (
         <button
           key={i}
           onClick={() => onSelect(i)}
           aria-label={`Ulasan ${i + 1}`}
-          className={`h-1.5 rounded-full transition-all duration-300 ${
-            current === i ? 'w-6 bg-gold-400' : 'w-2 bg-void-700 hover:bg-void-600'
-          }`}
-        />
+          className="p-2 flex items-center justify-center focus:outline-none"
+        >
+          <span
+            className={`block h-1.5 rounded-full transition-all duration-300 ${
+              current === i ? 'w-6 bg-gold-400' : 'w-2 bg-void-700 hover:bg-void-600'
+            }`}
+          />
+        </button>
       ))}
     </div>
   );
 }
 
-function useAutoSlide(total: number, intervalMs = 4000) {
+function useAutoSlide(total: number, intervalMs = 3000) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
 

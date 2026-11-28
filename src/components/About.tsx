@@ -1,7 +1,6 @@
 import { Coffee, Wifi, Clock, CircleDot } from 'lucide-react';
 
-const baristaImg =
-  'https://images.pexels.com/photos/15190560/pexels-photo-15190560.jpeg?auto=compress&cs=tinysrgb&w=900';
+const aboutImg = '/img/billiard-table.jpeg';
 
 const values = [
   {
@@ -63,30 +62,13 @@ function StoryImage() {
     <div className="relative mt-6 lg:mt-0">
       <div className="relative overflow-hidden rounded-lg border border-gold-600/20 shadow-2xl shadow-black/60">
         <img
-          src={baristaImg}
-          alt="Suasana One Pool and Coffee"
+          src={aboutImg}
+          alt="Suasana meja billiard One Pool and Coffee"
           className="w-full h-[320px] sm:h-[420px] lg:h-[500px] object-cover"
           loading="lazy"
+          decoding="async"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-void-950/80 via-transparent to-transparent" />
-      </div>
-    </div>
-  );
-}
-
-function DividerQuote() {
-  return (
-    <div
-      className="relative py-16 sm:py-20 overflow-hidden bg-cover bg-center border-y border-void-800/80"
-      style={{
-        backgroundImage: `url('https://images.pexels.com/photos/4098880/pexels-photo-4098880.jpeg?auto=compress&cs=tinysrgb&w=1600')`,
-      }}
-    >
-      <div className="absolute inset-0 bg-void-950/85 backdrop-blur-[2px]" />
-      <div className="relative max-w-3xl mx-auto text-center px-6">
-        <blockquote className="font-display text-2xl sm:text-4xl text-parchment-100 font-bold leading-snug">
-          "Satu tempat untuk semua momen santai terbaikmu."
-        </blockquote>
       </div>
     </div>
   );
@@ -95,13 +77,12 @@ function DividerQuote() {
 export default function About() {
   return (
     <section id="about" className="bg-void-950">
-      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-16 sm:py-24 lg:py-28">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-14 sm:py-20 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-12 lg:gap-16 items-center">
           <StoryContent />
           <StoryImage />
         </div>
       </div>
-      <DividerQuote />
     </section>
   );
 }

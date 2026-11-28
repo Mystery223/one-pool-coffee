@@ -1,6 +1,7 @@
 import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
+import BestSellerBanner from '@/components/BestSellerBanner';
 import Menu from '@/components/Menu';
 import Gallery from '@/components/Gallery';
 import Reviews from '@/components/Reviews';
@@ -15,6 +16,7 @@ export default function App() {
       <main>
         <Hero />
         <About />
+        <BestSellerBanner />
         <Menu />
         <Gallery />
         <Reviews />

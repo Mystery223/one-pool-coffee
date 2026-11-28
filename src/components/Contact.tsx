@@ -9,8 +9,8 @@ function TikTokIcon({ className }: { className?: string }) {
 }
 
 const contactItems = [
-  { icon: MapPin, title: 'Lokasi Kafe', text: 'Jl.Raya Leuwigoong No. 58, Desa/Kelurahan Leuwigoong, Kec. Leuwigoong, Kab. Garut, Jawa Barat 44192', href: 'https://maps.app.goo.gl/x9fGnJ1axZM1LoiS7' },
-  { icon: Phone, title: 'Telepon & WhatsApp', text: '+62 815-6321-8948', href: 'https://wa.me/6281563218948?text=Halo%20One%20Pool%20and%20Cafe%2C%20saya%20ingin%20tanya%20informasi%20meja%20dan%20menu' },
+  { icon: MapPin, title: 'Lokasi Kami', text: 'Jl.Raya Leuwigoong No. 58, Desa/Kelurahan Leuwigoong, Kec. Leuwigoong, Kab. Garut, Jawa Barat 44192', href: 'https://maps.app.goo.gl/x9fGnJ1axZM1LoiS7' },
+  { icon: Phone, title: 'Telepon & WhatsApp', text: '+62 815-6321-8948', href: 'https://wa.me/6281563218948?text=Halo%20One%20Pool%20and%20Coffee%2C%20saya%20ingin%20tanya%20informasi%20meja%20dan%20menu' },
   { icon: Mail, title: 'Email', text: 'projectag87@gmail.com', href: 'mailto:projectag87@gmail.com' },
   { icon: Clock, title: 'Jam Operasional', text: 'Senin – Minggu: 08:00 – 22:00 WIB' },
 ];
@@ -82,15 +82,15 @@ function MapView() {
   return (
     <div className="relative border border-void-800 rounded overflow-hidden min-h-[360px] bg-void-900 shadow-md">
       <iframe
-        title="Peta Lokasi One Pool and Cafe"
-        src="https://www.openstreetmap.org/export/embed.html?bbox=107.9489%2C-7.0962%2C107.9689%2C-7.0762&layer=mapnik&marker=-7.0861876%2C107.9589061"
+        title="Peta Lokasi One Pool and Coffee"
+        src="https://maps.google.com/maps?q=-7.0861876,107.9542927&hl=id&z=16&output=embed"
         className="w-full h-full min-h-[360px] border-0"
         loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"
       />
       <div className="absolute bottom-3 right-3 bg-void-950/90 border border-gold-500/40 px-3 py-1.5 rounded shadow">
         <a href="https://maps.app.goo.gl/x9fGnJ1axZM1LoiS7" target="_blank" rel="noreferrer" className="text-xs text-gold-300 hover:text-gold-200 font-medium inline-flex items-center gap-1.5">
-          Petunjuk Arah Google Maps <ExternalLink className="w-3 h-3" />
+          Buka di Google Maps <ExternalLink className="w-3 h-3" />
         </a>
       </div>
     </div>

@@ -5,12 +5,12 @@ interface GalleryItem {
 }
 
 const galleryImages: GalleryItem[] = [
-  { url: 'https://images.pexels.com/photos/35518412/pexels-photo-35518412.jpeg?auto=compress&cs=tinysrgb&w=800', label: 'Suasana Hangat', tall: true },
-  { url: 'https://images.pexels.com/photos/15860802/pexels-photo-15860802.jpeg?auto=compress&cs=tinysrgb&w=800', label: 'Ruang Terang' },
-  { url: 'https://images.pexels.com/photos/36484101/pexels-photo-36484101.jpeg?auto=compress&cs=tinysrgb&w=800', label: 'Sudut Nyaman' },
-  { url: 'https://images.pexels.com/photos/40175045/pexels-photo-40175045.jpeg?auto=compress&cs=tinysrgb&w=800', label: 'Secangkir Kesempurnaan', tall: true },
-  { url: 'https://images.pexels.com/photos/30853716/pexels-photo-30853716.jpeg?auto=compress&cs=tinysrgb&w=800', label: 'Sajian Segar' },
-  { url: 'https://images.pexels.com/photos/27246443/pexels-photo-27246443.jpeg?auto=compress&cs=tinysrgb&w=800', label: 'Momen Santai' },
+  { url: '/img/billiard-table.jpeg', label: 'Meja Billiard Standar', tall: true },
+  { url: '/img/billiard-action.jpeg', label: 'Akurasi & Permainan' },
+  { url: 'https://images.pexels.com/photos/15860802/pexels-photo-15860802.jpeg?auto=compress&cs=tinysrgb&w=800', label: 'Ruang Santai Kafe' },
+  { url: 'https://images.pexels.com/photos/40175045/pexels-photo-40175045.jpeg?auto=compress&cs=tinysrgb&w=800', label: 'Racikan Kopi Pilihan', tall: true },
+  { url: '/img/billiard-rack.jpeg', label: 'Setup Meja & Ball Rack' },
+  { url: '/img/billiard-cue.jpeg', label: 'Fokus & Komunitas' },
 ];
 
 function GalleryHeader() {

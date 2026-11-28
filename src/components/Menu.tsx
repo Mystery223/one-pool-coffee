@@ -58,7 +58,7 @@ const menuItems: MenuItem[] = [
     description: 'Espresso pekat bertemu susu segar, menghasilkan kopi susu iced yang sempurna dan nikmat.',
     price: 20000,
     category: 'coffee',
-    image: '/img/foto-7.jpeg',
+    image: '/img/Gula_aren.jpeg',
   },
   {
     id: '7',
@@ -66,7 +66,7 @@ const menuItems: MenuItem[] = [
     description: 'Kopi latte iced dengan milk foam tebal, tekstur lembut, dan aroma kopi yang kuat.',
     price: 19000,
     category: 'coffee',
-    image: '/img/foto-8.jpeg',
+    image: '/img/Latte.jpeg',
   },
   {
     id: '8',
@@ -74,7 +74,7 @@ const menuItems: MenuItem[] = [
     description: 'Espresso dan susu segar dipadu sirup vanilla premium, manis lembut dengan aroma harum yang menggoda.',
     price: 19000,
     category: 'coffee',
-    image: '/img/foto-9.jpeg',
+    image: '/img/Kopi_vanila.jpeg',
   },
   {
     id: '9',
@@ -82,7 +82,7 @@ const menuItems: MenuItem[] = [
     description: 'Kopi latte iced dengan sentuhan hazelnut yang kaya, menghadirkan rasa nutty yang memanjakan lidah.',
     price: 19000,
     category: 'coffee',
-    image: '/img/foto-10.jpeg',
+    image: '/img/Hazelnut.jpeg',
   },
   {
     id: '10',
@@ -90,7 +90,7 @@ const menuItems: MenuItem[] = [
     description: 'Perpaduan unik espresso dengan taro ungu yang creamy menjadikan rasa kopi yang berbeda dari biasanya.',
     price: 20000,
     category: 'coffee',
-    image: '/img/foto-11.jpeg',
+    image: '/img/Kopi_taro.jpeg',
   },
   {
     id: '11',
@@ -98,7 +98,7 @@ const menuItems: MenuItem[] = [
     description: 'Minuman taro lembut berpadu susu segar dingin yang gurih manis memanjakan.',
     price: 19000,
     category: 'milk-matcha',
-    image: '/img/foto-2.jpeg',
+    image: '/img/Milk_taro.jpeg',
   },
   {
     id: '12',
@@ -106,7 +106,7 @@ const menuItems: MenuItem[] = [
     description: 'Matcha otentik khas Jepang dengan susu segar creamy yang harum dan menenangkan.',
     price: 20000,
     category: 'milk-matcha',
-    image: '/img/foto-1.jpeg',
+    image: '/img/Milk_matcha.jpeg',
   },
   {
     id: '13',
@@ -114,7 +114,7 @@ const menuItems: MenuItem[] = [
     description: 'Perpaduan mewah matcha gurih, gula aren legit, dan susu dingin segar pilihan.',
     price: 20000,
     category: 'milk-matcha',
-    image: '/img/foto-4.jpeg',
+    image: '/img/Matcha_brown_sugar.jpeg',
   },
   {
     id: '14',
@@ -232,12 +232,15 @@ function CategoryTabs({ categories: cats, active, onSelect }: CategoryTabsProps)
 
 function ItemImage({ src, alt }: { src: string; alt: string }) {
   return (
-    <div className="relative aspect-[3/4] overflow-hidden bg-void-950">
+    <div className="relative aspect-[4/3] overflow-hidden bg-void-950">
       <img
         src={src}
         alt={alt}
         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
         loading="lazy"
+        decoding="async"
+        width={400}
+        height={300}
       />
     </div>
   );
@@ -268,7 +271,9 @@ function MenuItemCard({ item }: { item: MenuItem }) {
 
 export default function Menu() {
   const [activeCategory, setActiveCategory] = useState<MenuCategory>('all');
-  const filteredItems = activeCategory === 'all' ? menuItems : menuItems.filter((i) => i.category === activeCategory);
+  const filteredItems = activeCategory === 'all'
+    ? menuItems
+    : menuItems.filter((i) => i.category === activeCategory);
 
   return (
     <section id="menu" className="py-16 sm:py-24 lg:py-28 bg-void-950 border-t border-void-800/80">
